@@ -1,0 +1,31 @@
+{
+  "products": [
+    {
+      "id": "15c3",
+      "name": "phone",
+      "brand": "i phone",
+      "category": "Other",
+      "price": "400000",
+      "description": "red color,black colour",
+      "createdAt": "2025-09-01"
+    },
+    {
+      "id": "7e4e",
+      "name": "laptap",
+      "brand": "acer",
+      "category": "Computers",
+      "price": "33000",
+      "description": "sandelcolour",
+      "createdAt": "2025-09-01"
+    },
+    {
+      "id": "fee0",
+      "name": "phone",
+      "brand": "samsang",
+      "category": "Phones",
+      "price": "300000",
+      "description": "",
+      "createdAt": "2025-09-01"
+    }
+  ]
+}
