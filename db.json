@@ -1,20 +1,11 @@
 {
   "products": [
     {
-      "id": "15c3",
-      "name": "phone",
-      "brand": "i phone",
-      "category": "Other",
-      "price": "400000",
-      "description": "red color,black colour",
-      "createdAt": "2025-09-01"
-    },
-    {
       "id": "7e4e",
       "name": "laptap",
       "brand": "acer",
       "category": "Computers",
-      "price": "33000",
+      "price": "330000",
       "description": "sandelcolour",
       "createdAt": "2025-09-01"
     },
@@ -26,6 +17,60 @@
       "price": "300000",
       "description": "",
       "createdAt": "2025-09-01"
+    },
+    {
+      "id": "dca1",
+      "name": "laptop",
+      "brand": "Dell",
+      "category": "Computers",
+      "price": "300000",
+      "description": "ask colour",
+      "createdAt": "2025-09-02"
+    },
+    {
+      "id": "2343",
+      "name": "laptop",
+      "brand": "i phone",
+      "category": "Phones",
+      "price": "200000",
+      "description": "white colour",
+      "createdAt": "2025-09-02"
+    },
+    {
+      "id": "faac",
+      "name": "laptop",
+      "brand": "lenovo",
+      "category": "Computers",
+      "price": "330000",
+      "description": "yeloow",
+      "createdAt": "2025-09-02"
+    },
+    {
+      "id": "5cb9",
+      "name": "phone",
+      "brand": "Redmi",
+      "category": "Phones",
+      "price": "15000",
+      "description": "three colours avalible ,head set",
+      "createdAt": "2025-09-02"
+    },
+    {
+      "id": "a2be",
+      "name": "camera",
+      "brand": "DSLR",
+      "category": "Cameras",
+      "price": "25000",
+      "description": "100 MM Lens Comlementry",
+      "createdAt": "2025-09-02"
+    },
+    {
+      "id": "30f9",
+      "name": "camera",
+      "brand": "Cannon",
+      "category": "Cameras",
+      "price": "2000003333",
+      "description": "100MM lens",
+      "createdAt": "2025-09-02"
     }
   ]
 }
